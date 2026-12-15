@@ -5,13 +5,19 @@
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0027-remove-element) |
+| [0128-longest-consecutive-sequence](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0128-longest-consecutive-sequence) |
 | [3678-smallest-absent-positive-greater-than-average](https://github.com/rohithakanta744/Leetcode-2026/tree/master/3678-smallest-absent-positive-greater-than-average) |
 ## Hash Table
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0128-longest-consecutive-sequence) |
 | [3678-smallest-absent-positive-greater-than-average](https://github.com/rohithakanta744/Leetcode-2026/tree/master/3678-smallest-absent-positive-greater-than-average) |
 ## Two Pointers
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0027-remove-element) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
