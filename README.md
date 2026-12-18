@@ -27,5 +27,14 @@
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0020-valid-parentheses) |
 | [0171-excel-sheet-column-number](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0171-excel-sheet-column-number) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
