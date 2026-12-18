@@ -20,4 +20,12 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0128-longest-consecutive-sequence) |
+## Math
+|  |
+| ------- |
+| [0171-excel-sheet-column-number](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0171-excel-sheet-column-number) |
+## String
+|  |
+| ------- |
+| [0171-excel-sheet-column-number](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0171-excel-sheet-column-number) |
 <!---LeetCode Topics End-->
