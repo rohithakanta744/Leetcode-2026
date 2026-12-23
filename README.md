@@ -6,6 +6,7 @@
 | ------- |
 | [0027-remove-element](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0027-remove-element) |
 | [0128-longest-consecutive-sequence](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0128-longest-consecutive-sequence) |
+| [0238-product-of-array-except-self](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0238-product-of-array-except-self) |
 | [2104-sum-of-subarray-ranges](https://github.com/rohithakanta744/Leetcode-2026/tree/master/2104-sum-of-subarray-ranges) |
 | [3678-smallest-absent-positive-greater-than-average](https://github.com/rohithakanta744/Leetcode-2026/tree/master/3678-smallest-absent-positive-greater-than-average) |
 ## Hash Table
@@ -61,4 +62,8 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/rohithakanta744/Leetcode-2026/tree/master/2104-sum-of-subarray-ranges) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
