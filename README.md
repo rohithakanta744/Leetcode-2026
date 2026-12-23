@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0027-remove-element) |
 | [0128-longest-consecutive-sequence](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0128-longest-consecutive-sequence) |
 | [0238-product-of-array-except-self](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0238-product-of-array-except-self) |
@@ -17,6 +18,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 ## Union-Find
@@ -66,4 +68,8 @@
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0238-product-of-array-except-self) |
+## Sorting
+|  |
+| ------- |
+| [0015-3sum](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0015-3sum) |
 <!---LeetCode Topics End-->
