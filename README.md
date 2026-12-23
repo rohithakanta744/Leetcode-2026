@@ -35,6 +35,7 @@
 | [0020-valid-parentheses](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0171-excel-sheet-column-number](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0171-excel-sheet-column-number) |
+| [0686-repeated-string-match](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0686-repeated-string-match) |
 ## Stack
 |  |
 | ------- |
@@ -48,18 +49,22 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0686-repeated-string-match](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0686-repeated-string-match) |
 ## Z Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0686-repeated-string-match](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0686-repeated-string-match) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0686-repeated-string-match](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0686-repeated-string-match) |
 ## Boyer–Moore String-Search Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0686-repeated-string-match](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0686-repeated-string-match) |
 ## Monotonic Stack
 |  |
 | ------- |
