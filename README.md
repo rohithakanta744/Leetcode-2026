@@ -20,6 +20,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0015-3sum) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0027-remove-element](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 ## Union-Find
@@ -84,4 +85,8 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0015-3sum) |
+## Linked List
+|  |
+| ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0019-remove-nth-node-from-end-of-list) |
 <!---LeetCode Topics End-->
