@@ -19,6 +19,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0027-remove-element](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0027-remove-element) |
@@ -34,6 +35,7 @@
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0171-excel-sheet-column-number](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0171-excel-sheet-column-number) |
@@ -110,5 +112,10 @@
 ## Manacher
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0005-longest-palindromic-substring) |
 | [0214-shortest-palindrome](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0214-shortest-palindrome) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
