@@ -37,6 +37,7 @@
 | [0020-valid-parentheses](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0171-excel-sheet-column-number](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0171-excel-sheet-column-number) |
+| [0214-shortest-palindrome](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0214-shortest-palindrome) |
 | [0459-repeated-substring-pattern](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0459-repeated-substring-pattern) |
 | [0686-repeated-string-match](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0686-repeated-string-match) |
 | [1392-longest-happy-prefix](https://github.com/rohithakanta744/Leetcode-2026/tree/master/1392-longest-happy-prefix) |
@@ -54,6 +55,7 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0214-shortest-palindrome](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0214-shortest-palindrome) |
 | [0459-repeated-substring-pattern](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0459-repeated-substring-pattern) |
 | [0686-repeated-string-match](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0686-repeated-string-match) |
 | [1392-longest-happy-prefix](https://github.com/rohithakanta744/Leetcode-2026/tree/master/1392-longest-happy-prefix) |
@@ -62,6 +64,7 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0214-shortest-palindrome](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0214-shortest-palindrome) |
 | [0459-repeated-substring-pattern](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0459-repeated-substring-pattern) |
 | [0686-repeated-string-match](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0686-repeated-string-match) |
 | [1392-longest-happy-prefix](https://github.com/rohithakanta744/Leetcode-2026/tree/master/1392-longest-happy-prefix) |
@@ -69,6 +72,7 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0214-shortest-palindrome](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0214-shortest-palindrome) |
 | [0459-repeated-substring-pattern](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0459-repeated-substring-pattern) |
 | [0686-repeated-string-match](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0686-repeated-string-match) |
 | [1392-longest-happy-prefix](https://github.com/rohithakanta744/Leetcode-2026/tree/master/1392-longest-happy-prefix) |
@@ -96,9 +100,15 @@
 ## Rolling Hash
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0214-shortest-palindrome) |
 | [1392-longest-happy-prefix](https://github.com/rohithakanta744/Leetcode-2026/tree/master/1392-longest-happy-prefix) |
 ## Hash Function
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0214-shortest-palindrome) |
 | [1392-longest-happy-prefix](https://github.com/rohithakanta744/Leetcode-2026/tree/master/1392-longest-happy-prefix) |
+## Manacher
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0214-shortest-palindrome) |
 <!---LeetCode Topics End-->
