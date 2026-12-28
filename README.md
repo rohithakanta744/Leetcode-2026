@@ -10,6 +10,7 @@
 | [0238-product-of-array-except-self](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0238-product-of-array-except-self) |
 | [1408-string-matching-in-an-array](https://github.com/rohithakanta744/Leetcode-2026/tree/master/1408-string-matching-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/rohithakanta744/Leetcode-2026/tree/master/2104-sum-of-subarray-ranges) |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/rohithakanta744/Leetcode-2026/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 | [3678-smallest-absent-positive-greater-than-average](https://github.com/rohithakanta744/Leetcode-2026/tree/master/3678-smallest-absent-positive-greater-than-average) |
 ## Hash Table
 |  |
@@ -46,6 +47,7 @@
 | [1392-longest-happy-prefix](https://github.com/rohithakanta744/Leetcode-2026/tree/master/1392-longest-happy-prefix) |
 | [1408-string-matching-in-an-array](https://github.com/rohithakanta744/Leetcode-2026/tree/master/1408-string-matching-in-an-array) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/rohithakanta744/Leetcode-2026/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/rohithakanta744/Leetcode-2026/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 ## Stack
 |  |
 | ------- |
@@ -65,6 +67,7 @@
 | [1392-longest-happy-prefix](https://github.com/rohithakanta744/Leetcode-2026/tree/master/1392-longest-happy-prefix) |
 | [1408-string-matching-in-an-array](https://github.com/rohithakanta744/Leetcode-2026/tree/master/1408-string-matching-in-an-array) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/rohithakanta744/Leetcode-2026/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/rohithakanta744/Leetcode-2026/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 ## Z Algorithm
 |  |
 | ------- |
@@ -107,11 +110,13 @@
 | ------- |
 | [0214-shortest-palindrome](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0214-shortest-palindrome) |
 | [1392-longest-happy-prefix](https://github.com/rohithakanta744/Leetcode-2026/tree/master/1392-longest-happy-prefix) |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/rohithakanta744/Leetcode-2026/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 ## Hash Function
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0214-shortest-palindrome) |
 | [1392-longest-happy-prefix](https://github.com/rohithakanta744/Leetcode-2026/tree/master/1392-longest-happy-prefix) |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/rohithakanta744/Leetcode-2026/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 ## Manacher
 |  |
 | ------- |
@@ -121,4 +126,8 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0005-longest-palindromic-substring) |
+## Trie
+|  |
+| ------- |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/rohithakanta744/Leetcode-2026/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 <!---LeetCode Topics End-->
