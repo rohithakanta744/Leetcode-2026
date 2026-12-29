@@ -45,6 +45,7 @@
 | [0214-shortest-palindrome](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0214-shortest-palindrome) |
 | [0459-repeated-substring-pattern](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0459-repeated-substring-pattern) |
 | [0686-repeated-string-match](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0686-repeated-string-match) |
+| [0824-goat-latin](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0824-goat-latin) |
 | [1392-longest-happy-prefix](https://github.com/rohithakanta744/Leetcode-2026/tree/master/1392-longest-happy-prefix) |
 | [1408-string-matching-in-an-array](https://github.com/rohithakanta744/Leetcode-2026/tree/master/1408-string-matching-in-an-array) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/rohithakanta744/Leetcode-2026/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
