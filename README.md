@@ -18,6 +18,7 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0128-longest-consecutive-sequence) |
+| [0383-ransom-note](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0383-ransom-note) |
 | [3678-smallest-absent-positive-greater-than-average](https://github.com/rohithakanta744/Leetcode-2026/tree/master/3678-smallest-absent-positive-greater-than-average) |
 ## Two Pointers
 |  |
@@ -46,6 +47,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0171-excel-sheet-column-number](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0171-excel-sheet-column-number) |
 | [0214-shortest-palindrome](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0214-shortest-palindrome) |
+| [0383-ransom-note](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0383-ransom-note) |
 | [0394-decode-string](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0394-decode-string) |
 | [0459-repeated-substring-pattern](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0459-repeated-substring-pattern) |
 | [0686-repeated-string-match](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0686-repeated-string-match) |
@@ -146,4 +148,8 @@
 |  |
 | ------- |
 | [0394-decode-string](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0394-decode-string) |
+## Counting
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0383-ransom-note) |
 <!---LeetCode Topics End-->
