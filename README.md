@@ -44,6 +44,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0171-excel-sheet-column-number](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0171-excel-sheet-column-number) |
 | [0214-shortest-palindrome](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0214-shortest-palindrome) |
+| [0394-decode-string](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0394-decode-string) |
 | [0459-repeated-substring-pattern](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0459-repeated-substring-pattern) |
 | [0686-repeated-string-match](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0686-repeated-string-match) |
 | [0824-goat-latin](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0824-goat-latin) |
@@ -58,6 +59,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0020-valid-parentheses) |
+| [0394-decode-string](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0394-decode-string) |
 | [2104-sum-of-subarray-ranges](https://github.com/rohithakanta744/Leetcode-2026/tree/master/2104-sum-of-subarray-ranges) |
 ## Bracket Sequences
 |  |
@@ -137,4 +139,8 @@
 |  |
 | ------- |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/rohithakanta744/Leetcode-2026/tree/master/3042-count-prefix-and-suffix-pairs-i) |
+## Recursion
+|  |
+| ------- |
+| [0394-decode-string](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0394-decode-string) |
 <!---LeetCode Topics End-->
