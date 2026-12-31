@@ -37,6 +37,7 @@
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0002-add-two-numbers) |
 | [0171-excel-sheet-column-number](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0171-excel-sheet-column-number) |
 ## String
 |  |
@@ -117,6 +118,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0019-remove-nth-node-from-end-of-list) |
 ## Rolling Hash
 |  |
@@ -147,6 +149,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0002-add-two-numbers) |
 | [0394-decode-string](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0394-decode-string) |
 ## Counting
 |  |
