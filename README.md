@@ -10,6 +10,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0128-longest-consecutive-sequence) |
 | [0238-product-of-array-except-self](https://github.com/rohithakanta744/Leetcode-2026/tree/master/0238-product-of-array-except-self) |
 | [1408-string-matching-in-an-array](https://github.com/rohithakanta744/Leetcode-2026/tree/master/1408-string-matching-in-an-array) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/rohithakanta744/Leetcode-2026/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [2104-sum-of-subarray-ranges](https://github.com/rohithakanta744/Leetcode-2026/tree/master/2104-sum-of-subarray-ranges) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/rohithakanta744/Leetcode-2026/tree/master/2185-counting-words-with-a-given-prefix) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/rohithakanta744/Leetcode-2026/tree/master/3042-count-prefix-and-suffix-pairs-i) |
@@ -62,6 +63,7 @@
 | [1392-longest-happy-prefix](https://github.com/rohithakanta744/Leetcode-2026/tree/master/1392-longest-happy-prefix) |
 | [1408-string-matching-in-an-array](https://github.com/rohithakanta744/Leetcode-2026/tree/master/1408-string-matching-in-an-array) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/rohithakanta744/Leetcode-2026/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/rohithakanta744/Leetcode-2026/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/rohithakanta744/Leetcode-2026/tree/master/2185-counting-words-with-a-given-prefix) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/rohithakanta744/Leetcode-2026/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 ## Stack
